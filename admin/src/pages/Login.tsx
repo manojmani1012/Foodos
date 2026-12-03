@@ -29,7 +29,7 @@ export default function Login() {
     <div className="login">
       <form className="login-card" onSubmit={submit}>
         <div className="brand">
-          <img src="/favicon.svg" alt="" width={36} height={36} />
+          <img src="/favicon.png" alt="" width={36} height={36} style={{ objectFit: "contain" }} />
           <span>
             Foodos <small>Admin</small>
           </span>

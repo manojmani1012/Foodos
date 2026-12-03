@@ -45,7 +45,7 @@ export default function Layout() {
     <div className="shell">
       <aside className={menuOpen ? 'sidebar open' : 'sidebar'}>
         <div className="brand">
-          <img src="/favicon.svg" alt="" width={28} height={28} />
+          <img src="/favicon.png" alt="" width={28} height={28} style={{ objectFit: "contain" }} />
           <span>
             Foodos <small>Admin</small>
           </span>

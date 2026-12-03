@@ -8,7 +8,6 @@
     "scheme": "foodos",
     "userInterfaceStyle": "light",
     "ios": {
-      "icon": "./assets/expo.icon",
       "bundleIdentifier": "in.foodos.customer"
     },
     "android": {

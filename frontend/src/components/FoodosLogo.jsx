@@ -1,42 +1,30 @@
 import React from 'react'
-import logoImg from '../assets/LOGO.jpg'
+import tileImg from '../assets/foodos-mark.png'
+import glyphImg from '../assets/foodos-glyph.png'
 
 /**
- * variant='icon'   — tight square crop showing only the white icon
- * variant='inline' — icon crop + 'Foodos' wordmark in green (header)
+ * variant='icon'   - the white Foodos tile with the mark, for green backgrounds
+ * variant='inline' - the mark on its own, trimmed tight, plus the 'Foodos' wordmark
+ *                    in green, for white pages (a white tile would vanish there)
  */
 export default function FoodosLogo({ variant = 'inline', size = 40 }) {
-  const iconBox = (
-    <div
-      style={{
-        width: size,
-        height: size,
-        borderRadius: size * 0.22,
-        overflow: 'hidden',
-        flexShrink: 0,
-      }}
-    >
+  if (variant === 'icon') {
+    return (
       <img
-        src={logoImg}
+        src={tileImg}
         alt="Foodos"
-        style={{
-          width: '100%',
-          height: '100%',
-          objectFit: 'cover',
-          /* icon sits in the top-centre of the image */
-          objectPosition: 'center 18%',
-          display: 'block',
-        }}
+        style={{ width: size, height: size, display: 'block', flexShrink: 0 }}
       />
-    </div>
-  )
+    )
+  }
 
-  if (variant === 'icon') return iconBox
-
-  // 'inline' — icon + wordmark
   return (
-    <div style={{ display: 'flex', alignItems: 'center', gap: size * 0.3 }}>
-      {iconBox}
+    <div style={{ display: 'flex', alignItems: 'center', gap: size * 0.25 }}>
+      <img
+        src={glyphImg}
+        alt="Foodos"
+        style={{ height: size * 1.15, width: 'auto', display: 'block', flexShrink: 0 }}
+      />
       <span
         style={{
           fontSize: size * 0.7,
